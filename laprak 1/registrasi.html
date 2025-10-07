@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>registrasi</title>
+</head>
+<body>
+    <h1>Registrasi Akun</h1>
+
+    <form action="">
+        <fieldset>
+            <p>Formulir Registrasi</p>
+            <label for="Nama">Masukkan nama: </label>
+            <input required type="text" name="nama" id="nama" placeholder="Your name">
+
+            <br><br>
+            <label for="nim">Masukkan NIM: </label>
+            <input required type="number" name="nim" id="nim" placeholder="masukkan nim"  pattern="[0-9]{9}" title="Masukkan NIM 9 digit">
+
+            <br><br>
+            <label for="email">Masukkan email: </label>
+            <input required type="email" name="email" id="email" placeholder="Your email">
+
+            <br><br>
+            <label for="jenis kelamin">jenis kelamin</label><br>
+            <input type="radio" name="jk" id="pria" value="pria"><label for="pria">Laki-laki</label>
+            <input type="radio" name="jk" id="wanita" value="wanita"><label for="pria">Perempuan</label>
+
+            <br><br>
+            <label for="agama">Agama </label>
+            <select name="agama" id="agama">
+                <option value="Islam">Islam</option>
+                <option value="kristen">Kristen</option>
+                <option value="budha">budha</option>
+                <option value="khatolik">Khatolik</option>
+                <option value="hindu">Hindu</option>
+                <option value="konghucu">Konghucu</option>
+            </select>
+
+            <br><br>
+            <label for="password">Masukkan Password: </label>
+            <input required type="password" name="password" id="password" placeholder="Your Password">
+
+            <br><br>
+            <label for="password">Konfirmasi Password: </label>
+            <input required type="password" name="password" id="password" placeholder="Your Password">
+
+            <br><br>
+                <input type="submit" value="Daftar">
+
+        </fieldset>
+    </form>
+</body>
+</html>
