@@ -7,20 +7,25 @@
 </head>
 <body>
     <h1>Registrasi Akun</h1>
+    <!--sebagai heading atau judul utama yang muncul pada halaman web-->
 
     <form action="">
-        <fieldset>
+        <!--untuk membuat formulir input data-->
+        <fieldset> <!--untuk mengelompokkan data dalam form-->
             <p>Formulir Registrasi</p>
             <label for="Nama">Masukkan nama: </label>
             <input required type="text" name="nama" id="nama" placeholder="Your name">
+            <!--menampilkan form "masukkan nama"-->
 
-            <br><br>
+            <br><br> <!--untuk membuat baris baru-->
             <label for="nim">Masukkan NIM: </label>
             <input required type="number" name="nim" id="nim" placeholder="masukkan nim"  pattern="[0-9]{9}" title="Masukkan NIM 9 digit">
+            <!--memberikan syarat bahwa NIM yang dimasukkan harus 9 digit-->
 
-            <br><br>
+            <br><br><!--untuk membuat baris baru-->
             <label for="email">Masukkan email: </label>
             <input required type="email" name="email" id="email" placeholder="Your email">
+            <!--untuk menampilkan form-->
 
             <br><br>
             <label for="jenis kelamin">jenis kelamin</label><br>
@@ -48,6 +53,7 @@
 
             <br><br>
                 <input type="submit" value="Daftar">
+                <!--menampilkan tombol kirim button--> 
 
         </fieldset>
     </form>
